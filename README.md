@@ -5,16 +5,16 @@ I mostly write Python and Java, and I like projects that work with real data.
 
 Looking for a summer internship for 2027 and a part-time job next to my studies.
 
-[LinkedIn](https://www.linkedin.com/in/bilalhussainm)
+[bilalhussain.no](https://bilalhussain.no) · [LinkedIn](https://www.linkedin.com/in/bilalhussainm)
 
 ## Projects
 
-**[FireSeason](https://github.com/mbilal1005/FireSeason---Nasa-Hackathon-)**  
+**[FireSeason](https://github.com/mbilal1005/FireSeason-Nasa-Hackathon)**  
 NASA Space Apps Challenge 2026, Oslo. Makes fire detections from two NASA satellites
 (MODIS and VIIRS) comparable over time, so you can tell if a fire season is actually unusual.
 Python, pandas, Streamlit.
 
-**[AeroScript](https://github.com/mbilal1005/Aeroscript)**  
+**[AeroScript](https://github.com/mbilal1005/Aeroscript_)**  
 A small language for drone flight missions with its own lexer, parser, static analysis
 and interpreter. Java, ANTLR4, Gradle.
 
