@@ -1,50 +1,31 @@
-# Hi, I'm Bilal 👋
+# Bilal Hussain
 
-CS student at the University of Oslo (Digital Economics & Management), building AI tools and language runtimes.
+Informatics student at the University of Oslo, on the Digital Economics and Management track.
+I mostly write Python and Java, and I like projects that work with real data.
 
----
+Looking for a summer internship for 2027 and a part-time job next to my studies.
+
+[LinkedIn](https://www.linkedin.com/in/bilalhussainm)
 
 ## Projects
 
+**[FireSeason](https://github.com/mbilal1005/FireSeason---Nasa-Hackathon-)**  
+NASA Space Apps Challenge 2026, Oslo. Makes fire detections from two NASA satellites
+(MODIS and VIIRS) comparable over time, so you can tell if a fire season is actually unusual.
+Python, pandas, Streamlit.
+
+**[AeroScript](https://github.com/mbilal1005/Aeroscript)**  
+A small language for drone flight missions with its own lexer, parser, static analysis
+and interpreter. Java, ANTLR4, Gradle.
+
 **[News-rag-app](https://github.com/mbilal1005/News-rag-app)**  
-FastAPI service that fetches news from RSS feeds, stores articles in PostgreSQL, indexes them with FAISS, and lets you query them in natural language. Fully Dockerized.
+Pulls news from RSS feeds into PostgreSQL and answers questions about it, with a link
+back to the source. FastAPI, LangChain, FAISS, Docker.
 
 **[pdf-rag-app](https://github.com/mbilal1005/pdf-rag-app)**  
-Ask questions about any PDF using natural language. RAG pipeline with LangChain, OpenAI, and FAISS — returns answers with source page numbers.
+Ask a PDF a question and get an answer with page numbers. LangChain, OpenAI, FAISS.
 
-**[Aeroscript](https://github.com/mbilal1005/Aeroscript)**  
-Domain-specific language for programming drone flight missions. Full compiler pipeline: lexer, parser, AST, static analysis, and interpreter. Written in Java with ANTLR, built with Gradle.
+## Smaller stuff
 
-**Football Result Predictor** *(in progress)*  
-ML model for predicting match outcomes from historical data.
-
----
-
-## Other Projects
-
-| Project | Description |
-|--------|-------------|
-| [Chess](https://github.com/mbilal1005/Chess) | PvP chess with full rule implementation in Python |
-| [Tetris](https://github.com/mbilal1005/Tetris) | Classic Tetris in Python |
-| [Game of Life](https://github.com/mbilal1005/Game-of-life) | Conway's Game of Life simulation in Python |
-| [Lahore Tourist Website](https://github.com/mbilal1005/Lahore-tourist-website) | Static tourism website built with HTML/CSS |
-
----
-
-## Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
----
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/bilal-hussain-1780b622a/) 
-
+[Chess](https://github.com/mbilal1005/Chess) · [Tetris](https://github.com/mbilal1005/Tetris) ·
+[Game of Life](https://github.com/mbilal1005/Game-of-life) · [Lahore tourist site](https://github.com/mbilal1005/Lahore-tourist-website)
