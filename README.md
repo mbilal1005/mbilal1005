@@ -19,7 +19,7 @@ A small language for drone flight missions with its own lexer, parser, static an
 and interpreter. Java, ANTLR4, Gradle.
 
 **[News-rag-app](https://github.com/mbilal1005/News-rag-app)**  
-Pulls news from RSS feeds into PostgreSQL and answers questions about it, with a link
+Summarizes and categorizes news from RSS feeds and answers questions about it, with a link
 back to the source. FastAPI, LangChain, FAISS, Docker.
 
 **[pdf-rag-app](https://github.com/mbilal1005/pdf-rag-app)**  
