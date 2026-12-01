@@ -15,7 +15,7 @@ NASA Space Apps Challenge 2026, Oslo. Makes fire detections from two NASA satell
 Python, pandas, Streamlit.
 
 **[AeroScript](https://github.com/mbilal1005/Aeroscript_)**  
-A small language for drone flight missions with its own lexer, parser, static analysis
+A small language for drone flight missions with an ANTLR grammar, static analysis
 and interpreter. Java, ANTLR4, Gradle.
 
 **[News-rag-app](https://github.com/mbilal1005/News-rag-app)**  
